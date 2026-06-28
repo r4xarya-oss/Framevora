@@ -1,0 +1,148 @@
+{
+  "theme_and_archetype": {
+    "archetype": "Archetype 5: Luxury & Premium",
+    "theme": "Dark",
+    "vibe": "Cinematic, Editorial, Hand-crafted, Mysterious",
+    "rationale": "For an Awwwards-winning media agency, the aesthetic must feel expensive, immersive, and heavily reliant on motion and high contrast. Dark theme (#0D0D0D) allows gradient accents (#7B61FF) and split-typography to pop."
+  },
+  "colors": {
+    "background": {
+      "default": "#0D0D0D",
+      "card": "#171717",
+      "glass": "rgba(23, 23, 23, 0.4)"
+    },
+    "primary": {
+      "default": "#7B61FF",
+      "hover": "#8E77FF"
+    },
+    "secondary": {
+      "default": "#9D8BFF",
+      "hover": "#B3A5FF"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#C9C9C9",
+      "muted": "#8A8A8A"
+    },
+    "border": {
+      "default": "rgba(255,255,255,0.08)",
+      "highlight": "rgba(255,255,255,0.15)"
+    },
+    "gradients": {
+      "hero_accent": "linear-gradient(135deg, #7B61FF 0%, #9D8BFF 100%)",
+      "text_glow": "linear-gradient(to right, #FFFFFF, #9D8BFF)",
+      "surface_glow": "radial-gradient(circle at center, rgba(123, 97, 255, 0.15) 0%, transparent 70%)"
+    }
+  },
+  "typography": {
+    "font_pairing": {
+      "primary": "Cabinet Grotesk",
+      "secondary": "General Sans",
+      "rationale": "While the user suggested Inter, it borders on 'AI slop' aesthetic when overused. Upgrading to Cabinet Grotesk for massive, editorial headings pairs beautifully with General Sans for highly legible, geometric body text."
+    },
+    "scales": {
+      "h1": "text-5xl md:text-7xl lg:text-[7vw] font-black tracking-tighter leading-[0.9]",
+      "h2": "text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]",
+      "h3": "text-2xl md:text-3xl font-bold tracking-tight",
+      "body": "text-base md:text-lg text-[#C9C9C9] font-medium leading-relaxed tracking-wide",
+      "overline": "text-xs md:text-sm uppercase tracking-[0.3em] text-[#9D8BFF] font-semibold"
+    }
+  },
+  "layout_and_grids": {
+    "spacing_system": "Generous spacing. Use py-24 to py-40 for sections to create cinematic breathing room.",
+    "grid_type": "Asymmetrical / Tetris Grid (Mode A). Break the standard 12-column by offsetting images, overlapping text on images, and using negative space as a core design element.",
+    "borders": "1px solid rgba(255,255,255,0.08) on cards and dividers. No heavy boxes."
+  },
+  "components": {
+    "navigation": {
+      "type": "Animated Fullscreen Menu",
+      "specs": "Glassmorphism header (backdrop-blur-xl bg-[#0D0D0D]/60). Hamburger icon uses magnetic hover. Clicking opens a full-screen #0D0D0D overlay with massive staggering text links (Cabinet Grotesk) and social links at the bottom."
+    },
+    "hero": {
+      "type": "Split Text + Gradient Parallax",
+      "specs": "Massive H1 split via SplitType. Gradient mesh (radial) tracking cursor in background softly. 'Scroll down' indicator pinned to bottom with infinite bounce."
+    },
+    "services_grid": {
+      "type": "Interactive Magnetic Cards",
+      "specs": "Cards at #171717 with border-white/10. On hover: border glows, card tilts slightly (GSAP/Framer), and internal image scales up (scale-105). Display services: Long Form Video, Podcast, Thumbnails, Shorts."
+    },
+    "portfolio": {
+      "type": "Pinned Horizontal Scroll",
+      "specs": "Container pins on scroll, internal row moves horizontally (GSAP ScrollTrigger x-axis mapping). Large 16:9 video thumbnails with play button overlay."
+    },
+    "testimonials": {
+      "type": "Premium Swiper Slider",
+      "specs": "Center slide active (scale-100, opacity-100). Adjacent slides blurred (blur-sm) and scaled down (scale-90). Custom next/prev arrows with magnetic effect."
+    },
+    "footer": {
+      "type": "Large CTA",
+      "specs": "Massive typography 'LET'S WORK' at text-[12vw]. Sticky footer reveal (z-[-1] under main wrapper)."
+    },
+    "custom_cursor": {
+      "type": "GSAP Follower",
+      "specs": "Small white dot by default. Expands to a transparent circle with border on clickable elements. Changes to 'Play' or 'Drag' text inside circle on specific sections."
+    }
+  },
+  "animations": {
+    "smooth_scroll": "Lenis for momentum scrolling (MANDATORY).",
+    "text_reveal": "GSAP SplitText (or SplitType) + ScrollTrigger. Characters/words translate Y from 100% with stagger and clip-path.",
+    "page_transitions": "Framer Motion or GSAP layer wipe (#7B61FF to #0D0D0D) on route change.",
+    "parallax": "Use data-speed attributes on images to move them slower than the scroll speed."
+  },
+  "media_assets": {
+    "hero_and_academy": [
+      {
+        "url": "https://images.pexels.com/photos/3411420/pexels-photo-3411420.jpeg",
+        "alt": "Professional cameraman on film set"
+      },
+      {
+        "url": "https://images.pexels.com/photos/6621416/pexels-photo-6621416.jpeg",
+        "alt": "Cinematographer setting up studio shoot"
+      }
+    ],
+    "services_and_tech": [
+      {
+        "url": "https://images.pexels.com/photos/8100060/pexels-photo-8100060.jpeg",
+        "alt": "Video editor with multiple monitors color grading"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1502209877429-d7c6df9eb3f9",
+        "alt": "High end workstation"
+      }
+    ],
+    "office_and_about": [
+      {
+        "url": "https://images.pexels.com/photos/1170412/pexels-photo-1170412.jpeg",
+        "alt": "Modern open plan creative agency office"
+      },
+      {
+        "url": "https://images.pexels.com/photos/36389508/pexels-photo-36389508.jpeg",
+        "alt": "Stylish dark home office studio setup"
+      }
+    ],
+    "team_and_testimonials": [
+      {
+        "url": "https://images.pexels.com/photos/17685845/pexels-photo-17685845.jpeg",
+        "alt": "Professional young man portrait"
+      },
+      {
+        "url": "https://images.pexels.com/photos/12396627/pexels-photo-12396627.jpeg",
+        "alt": "Professional young woman portrait"
+      }
+    ],
+    "sponsors_and_logos": [
+      {
+        "url": "https://images.pexels.com/photos/21898300/pexels-photo-21898300.jpeg",
+        "alt": "Pexels logo dark background"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "STRICTLY use the provided media URLs. DO NOT use generic placeholders like via.placeholder.com.",
+    "Implement data-testid attributes on ALL interactive elements (buttons, form inputs, sliders) using kebab-case role-based names (e.g., data-testid='hero-cta-button').",
+    "Use Tailwind CSS for layout styling and GSAP + ScrollTrigger for complex scroll animations.",
+    "Implement Lenis for smooth scrolling in the main Layout/App component.",
+    "Ensure glassmorphism effects have sufficient contrast. Do not use fully transparent headers; rely on backdrop-blur-xl with a dark tint.",
+    "All cards and interactive surfaces must have hover states (scale, border glow, or magnetic pull)."
+  ]
+}
