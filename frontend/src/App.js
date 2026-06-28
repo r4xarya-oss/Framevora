@@ -11,6 +11,9 @@ import Contact from "@/pages/Contact";
 import FAQPage from "@/pages/FAQ";
 import Blog from "@/pages/Blog";
 import Legal from "@/pages/Legal";
+import Work from "@/pages/Work";
+import AdminLogin from "@/pages/admin/Login";
+import AdminDashboard from "@/pages/admin/Dashboard";
 import { Toaster } from "@/components/ui/sonner";
 
 function App() {
@@ -23,6 +26,7 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
             <Route path="/services/:slug" element={<ServiceDetail />} />
+            <Route path="/work" element={<Work />} />
             <Route path="/academy" element={<Academy />} />
             <Route path="/careers" element={<Careers />} />
             <Route path="/contact" element={<Contact />} />
@@ -32,6 +36,8 @@ function App() {
             <Route path="/terms" element={<Legal kind="terms" />} />
             <Route path="/refund" element={<Legal kind="refund" />} />
           </Route>
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route path="/admin" element={<AdminDashboard />} />
         </Routes>
       </BrowserRouter>
       <Toaster position="top-right" theme="dark" />

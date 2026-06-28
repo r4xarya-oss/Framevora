@@ -9,6 +9,7 @@ const LINKS = [
   { to: "/", label: "Home", id: NAV.linkHome },
   { to: "/about", label: "About", id: NAV.linkAbout },
   { to: "/services", label: "Services", id: NAV.linkServices },
+  { to: "/work", label: "Work", id: "nav-link-work" },
   { to: "/academy", label: "Academy", id: NAV.linkAcademy },
   { to: "/careers", label: "Join Us", id: NAV.linkCareers },
   { to: "/blog", label: "Blog", id: NAV.linkBlog },
@@ -77,7 +78,7 @@ export default function Navigation() {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-9">
-            {LINKS.slice(1, 7).map((l) => (
+            {LINKS.slice(1, 8).map((l) => (
               <NavLink
                 key={l.to}
                 to={l.to}

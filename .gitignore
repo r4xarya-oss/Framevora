@@ -82,3 +82,10 @@ memory/test_credentials.md
 android-sdk/project.zip
 project.tar.gz
 project.zip
+.env
+.env.*
+*.env
+credentials.json
+*.key
+.credentials
+archive.zip
