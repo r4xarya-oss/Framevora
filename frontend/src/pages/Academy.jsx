@@ -61,8 +61,8 @@ export default function Academy() {
 
       <section className="pb-32">
         <div className="mx-auto max-w-[1400px] px-6 md:px-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {items.map((it, i) => (
-            <article key={i} className="surface rounded-3xl overflow-hidden group cursor-pointer" data-cursor="hover" data-cursor-label="Watch">
+          {items.map((it) => (
+            <article key={it.title} className="surface rounded-3xl overflow-hidden group cursor-pointer" data-cursor="hover" data-cursor-label="Watch">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img src={it.img} alt={it.title} loading="lazy" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                 <div className="absolute inset-0 grid place-items-center">

@@ -39,7 +39,7 @@ export default function FAQPage() {
       <section className="pb-32">
         <div className="mx-auto max-w-[900px] px-6 md:px-10 divide-y divide-white/10 border-y border-white/10">
           {items.map((f, i) => (
-            <details key={i} data-testid={FAQ.item(i)} className="group py-6">
+            <details key={f.q} data-testid={FAQ.item(i)} className="group py-6">
               <summary className="flex items-center justify-between cursor-pointer list-none">
                 <span className="font-display text-2xl md:text-3xl text-white pr-6">{f.q}</span>
                 <span className="h-10 w-10 rounded-full border border-white/15 grid place-items-center text-white group-open:rotate-45 transition-transform">+</span>

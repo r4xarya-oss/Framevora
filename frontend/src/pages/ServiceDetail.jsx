@@ -112,7 +112,7 @@ export default function ServiceDetail() {
           </SplitReveal>
           <div className="divide-y divide-white/10 border-y border-white/10">
             {FAQS.map((f, i) => (
-              <details key={i} data-testid={F.item(i)} className="group py-5">
+              <details key={f.q} data-testid={F.item(i)} className="group py-5">
                 <summary className="flex items-center justify-between cursor-pointer list-none">
                   <span className="font-display text-xl md:text-2xl text-white pr-6">{f.q}</span>
                   <span className="h-9 w-9 rounded-full border border-white/15 grid place-items-center text-white group-open:rotate-45 transition-transform">+</span>

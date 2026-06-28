@@ -8,7 +8,7 @@ export default function Marquee({ items, speed = 40 }) {
       >
         {list.map((it, i) => (
           <span
-            key={i}
+            key={`${it}-${i}`}
             className="font-display text-3xl md:text-5xl text-white/35 tracking-tight"
           >
             {it}

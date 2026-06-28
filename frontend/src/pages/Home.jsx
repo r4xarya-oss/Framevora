@@ -27,16 +27,31 @@ import {
   PROCESS,
   TESTIMONIALS,
   FAQS,
-  BRAND,
 } from "@/lib/data";
 import SplitReveal from "@/components/SplitReveal";
 import MagneticButton from "@/components/MagneticButton";
 import Marquee from "@/components/Marquee";
-import { HERO, SERVICE, PORTFOLIO as PT, TESTIMONIAL, FAQ as F } from "@/constants/testIds";
+import { HERO, SERVICE, PORTFOLIO as PT, FAQ as F } from "@/constants/testIds";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const ICONS = { Film, Mic, Image: ImageIcon, Smartphone, Tv, Search, Code2, TrendingUp, Share2 };
+
+// Hoisted Swiper config (avoids new object refs each render)
+const SWIPER_MODULES = [EffectCoverflow, Autoplay, Keyboard, Mousewheel];
+const SWIPER_AUTOPLAY = { delay: 4500, disableOnInteraction: false };
+const SWIPER_KEYBOARD = { enabled: true };
+const SWIPER_BREAKPOINTS = {
+  768: { slidesPerView: 2.2 },
+  1100: { slidesPerView: 2.8 },
+};
+const SWIPER_COVERFLOW = {
+  rotate: 0,
+  stretch: 0,
+  depth: 80,
+  modifier: 1,
+  slideShadows: false,
+};
 
 export default function Home() {
   const heroRef = useRef(null);
@@ -401,30 +416,21 @@ export default function Home() {
           </div>
         </div>
         <Swiper
-          modules={[EffectCoverflow, Autoplay, Keyboard, Mousewheel]}
+          modules={SWIPER_MODULES}
           effect="coverflow"
           centeredSlides
           loop
           grabCursor
           slidesPerView={1.4}
           spaceBetween={24}
-          autoplay={{ delay: 4500, disableOnInteraction: false }}
-          keyboard={{ enabled: true }}
-          breakpoints={{
-            768: { slidesPerView: 2.2 },
-            1100: { slidesPerView: 2.8 },
-          }}
-          coverflowEffect={{
-            rotate: 0,
-            stretch: 0,
-            depth: 80,
-            modifier: 1,
-            slideShadows: false,
-          }}
+          autoplay={SWIPER_AUTOPLAY}
+          keyboard={SWIPER_KEYBOARD}
+          breakpoints={SWIPER_BREAKPOINTS}
+          coverflowEffect={SWIPER_COVERFLOW}
           className="!pb-16"
         >
-          {TESTIMONIALS.map((t, i) => (
-            <SwiperSlide key={i} data-cursor="drag" data-cursor-label="Drag">
+          {TESTIMONIALS.map((t) => (
+            <SwiperSlide key={t.name} data-cursor="drag" data-cursor-label="Drag">
               <article className="surface rounded-3xl p-8 md:p-10 h-full mx-auto max-w-[640px]">
                 <p className="text-2xl md:text-3xl font-display tracking-tight text-white leading-tight">
                   “{t.body}”
@@ -457,7 +463,7 @@ export default function Home() {
           <div className="divide-y divide-white/10 border-y border-white/10">
             {FAQS.slice(0, 4).map((f, i) => (
               <details
-                key={i}
+                key={f.q}
                 data-testid={F.item(i)}
                 className="group py-6"
               >

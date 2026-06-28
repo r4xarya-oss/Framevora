@@ -95,7 +95,7 @@ export default function About() {
               "https://images.pexels.com/photos/6953867/pexels-photo-6953867.jpeg",
               "https://images.pexels.com/photos/6621416/pexels-photo-6621416.jpeg",
             ].map((u, i) => (
-              <div key={i} className={`relative rounded-3xl overflow-hidden border border-white/10 ${i % 3 === 1 ? "md:translate-y-10" : ""}`}>
+              <div key={u} className={`relative rounded-3xl overflow-hidden border border-white/10 ${i % 3 === 1 ? "md:translate-y-10" : ""}`}>
                 <img src={u} alt="" className="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform duration-700" />
               </div>
             ))}
