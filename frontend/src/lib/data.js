@@ -10,10 +10,10 @@ export const BRAND = {
   logoMark:
     "https://customer-assets.emergentagent.com/job_awwwards-studio-2/artifacts/8jktbf1u_LOGO.png",
   social: [
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "YouTube", href: "https://youtube.com" },
-    { label: "LinkedIn", href: "https://linkedin.com" },
-    { label: "Facebook", href: "https://facebook.com" },
+    { label: "Instagram", href: "https://www.instagram.com/iambhavyanagar?igsh=dzJrcHJ5Nm0xb21w" },
+    { label: "YouTube", href: "https://www.instagram.com/r4xarya?igsh=MW1kbGExd2xrMmxxeA==" },
+    { label: "LinkedIn", href: "https://www.instagram.com/iambhavyanagar?igsh=dzJrcHJ5Nm0xb21w" },
+    { label: "Facebook", href: "https://www.instagram.com/r4xarya?igsh=MW1kbGExd2xrMmxxeA==" },
   ],
 };
 

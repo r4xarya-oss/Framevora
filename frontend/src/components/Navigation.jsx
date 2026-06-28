@@ -71,14 +71,9 @@ export default function Navigation() {
           <Link
             to="/"
             data-testid={NAV.logo}
-            className="flex items-center gap-3 text-white font-display tracking-tight"
+            className="flex items-center gap-2 text-white font-display tracking-tight"
           >
-            <img
-              src={BRAND.logoMark}
-              alt={BRAND.name}
-              className="h-10 w-10 rounded-full object-cover"
-            />
-            <span className="text-xl tracking-wider">{BRAND.name}</span>
+            <span className="text-xl tracking-[0.18em]">{BRAND.name}</span>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-9">
@@ -126,9 +121,8 @@ export default function Navigation() {
           <div className="flex items-center justify-between px-6 md:px-10 pt-6">
             <Link
               to="/"
-              className="text-white font-display tracking-tight text-xl flex items-center gap-3"
+              className="text-white font-display tracking-[0.18em] text-xl"
             >
-              <img src={BRAND.logoMark} alt={BRAND.name} className="h-10 w-10 rounded-full object-cover" />
               {BRAND.name}
             </Link>
             <button

@@ -1,0 +1,27 @@
+{
+  "summary": "First-finish smoke test of FRAMEVORA site. Backend: 5/5 endpoints (POST/GET contact, POST/GET applications, POST newsletter with idempotency) returned HTTP 200 with valid records. Frontend: homepage shows FRAMEVORA wordmark + hero H1, nav menu open/close works, all 8 nav links present, /services lists 8 service cards, /services/seo-services renders, contact form submits and shows success state, careers apply form submits and shows success state, newsletter footer submit OK, FAQ accordion expands, /privacy /terms /refund all show FRAMEVORA + support email, footer contains Dehradun, +91 9675434348, support.framevora@gmail.com and '2026 FRAMEVORA' copyright. Zero console errors.",
+  "tested_scope": ["backend", "frontend", "integration"],
+  "passed": [
+    "POST /api/contact -> 200 with stored record",
+    "GET /api/contact -> 200 list (>=1)",
+    "POST /api/newsletter -> 200; duplicate returns same id (idempotent)",
+    "POST /api/applications -> 200 with stored record",
+    "GET /api/applications -> 200 list (>=1)",
+    "Homepage loads, FRAMEVORA wordmark in nav, hero H1 visible, 0 console errors",
+    "Nav menu opens (nav-menu-open), all 8 links present, closes (nav-menu-close)",
+    "/services renders 8 service cards (service-card-*)",
+    "/services/seo-services renders SEO detail",
+    "/contact form submits successfully -> contact-success shown",
+    "/careers apply form submits successfully -> apply-success shown (apply-role is a <select>)",
+    "Footer newsletter submit accepted",
+    "/faq accordion items (5) expand on click",
+    "/privacy /terms /refund render with FRAMEVORA + support.framevora@gmail.com",
+    "Footer shows Dehradun, +91 9675434348, support.framevora@gmail.com, '2026 FRAMEVORA' copyright"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true,
+  "notes": "apply-role field is a <select> (not text input); tests should use select_option. Did not explicitly verify nav 'Start your project' CTA click navigates to /contact and social icon URLs - low risk, defer to full testing pass."
+}

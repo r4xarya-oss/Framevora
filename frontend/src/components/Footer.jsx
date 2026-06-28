@@ -88,9 +88,8 @@ export default function Footer() {
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10 mb-16">
           <div className="col-span-2 md:col-span-1">
-            <div className="flex items-center gap-3 mb-5">
-              <img src={BRAND.logoMark} alt={BRAND.name} className="h-12 w-12 rounded-full object-cover" />
-              <span className="font-display text-xl tracking-wider">{BRAND.name}</span>
+            <div className="mb-5">
+              <span className="font-display text-2xl tracking-[0.18em]">{BRAND.name}</span>
             </div>
             <p className="text-white/55 text-sm leading-relaxed">{BRAND.tagline}</p>
             <p className="text-white/55 text-sm mt-4">{BRAND.location}</p>
